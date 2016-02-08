@@ -6,29 +6,29 @@
 #### - Configure using knife/client rb file
 
 
-![image](media/add_credentials.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/add_credentials.png)
 
 #### - Confirm the auth succeeded
 
 
-![image](media/credentials.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/credentials.png)
 
 
 ## Configure your job
 
 #### - Build parameter - List Chef enviroments
 
-![image](media/job_env_cfg.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/job_env_cfg.png)
 
 #### - Build wrapper - Save details to data bag item
 
-![image](media/job_wrapper_cfg.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/job_wrapper_cfg.png)
 
 ## Run the job
 
 #### - Environments pulled from the Chef server
 
-![image](media/env_list.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/env_list.png)
 
 #### - Console output
 
@@ -39,11 +39,11 @@
 
 ```
 
-![image](media/console.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/console.png)
 
 #### - Data bag item
 
-![image](media/server.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/server.png)
 
 
 
@@ -52,8 +52,8 @@
 
 #### - Project page - Environment report link
 
-![image](media/project.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/project.png)
 
 #### - Environment Report page
 
-![image](media/report.png)
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/report.png)
