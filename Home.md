@@ -1,9 +1,9 @@
 
 # The story in pictures
 
-## Authenticate with the Chef server
+## Authenticate with the Chef server. You can create multiple credentials if you wish.
 
-#### - Configure using knife/client rb file
+#### - Configure the credential from a knife/client .rb file. This should be an admin client! The .rb/.pem files can be deleted later.
 
 
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/add_credentials.png)
@@ -14,46 +14,42 @@
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/credentials.png)
 
 
-## Configure your job
+## Configure your job.
 
-#### - Build parameter - List Chef enviroments
+#### - Add a new Build parameter - 'List Chef enviroments'. Note that you can replace this with any build parameter or env variable as long as you reference it in the build wrapper (see below)
 
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/job_env_cfg.png)
 
-#### - Build wrapper - Save details to data bag item
+#### - Add new Build wrapper - 'Save details to data bag item'. The wrapper needs to know which environment you are deploying to, which packages and where you want to save this information (in which Chef data bag item)
 
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/job_wrapper_cfg.png)
 
-## Run the job
+#### Add a new build step which runs chef-client on the servers. You can skip this step if you don't require immediate deployment. Given that the chef-client service is running on your servers it will eventually deploy the changes.
 
-#### - Environments pulled from the Chef server
-
-![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/env_list.png)
-
-#### - Console output
-
-**NOTE:: The wrappper only updates the DBI, how you run Chef on the remote servers is up to you; in the simplest case this would be a build step like::**
+For immediate deployment you can do something like:
 
 ```
   knife ssh "chef_environment:$ENV AND role:myapp 'sudo chef-client'" 
 
 ```
 
-![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/console.png)
+## Run the job. If you have parameterized the build and if you used the 'List Chef environments' parameter the plugin will retrieve the environments from the Chef server
 
-#### - Data bag item
+![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/env_list.png)
+
+
+The selected data bag item will be updated:
 
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/server.png)
 
+The plugin will generate environment report page where you can track what got deployed where
 
-
-## See the report
-
-
-#### - Project page - Environment report link
+This is available for both the project and for individual builds:
 
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/project.png)
 
-#### - Environment Report page
+
+Report 
+
 
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/report.png)
