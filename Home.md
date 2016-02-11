@@ -24,7 +24,8 @@
 
 ![image](https://github.com/zhelyan/jenkins-chef-wrapper/wiki/media/job_wrapper_cfg.png)
 
-#### Add a new build step which runs chef-client on the servers. You can skip this step if you don't require immediate deployment. Given that the chef-client service is running on your servers it will eventually deploy the changes.
+
+#### - Add a new build step which runs chef-client on the servers. You can skip this step if you don't require immediate deployment. Given that the chef-client service is running on your servers it will eventually deploy the changes.
 
 For immediate deployment you can do something like:
 
