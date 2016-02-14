@@ -4,7 +4,7 @@
 ## Authenticate with the Chef server. 
 You can create multiple credentials if you wish.
 
-#### - Configure the credential from a knife/client .rb file. 
+#### - Configure the Chef API from a knife/client .rb file. 
 This should be an admin client! The .rb/.pem files can be deleted later.
 
 ![image](https://raw.githubusercontent.com/wiki/zhelyan/jenkins-chef-artifact-release/media/add_credentials.png)
