@@ -23,7 +23,7 @@ Note that you can replace this with any build parameter or env variable as long 
 ![image](https://raw.githubusercontent.com/wiki/zhelyan/jenkins-chef-artifact-release/media/job_env_cfg.png)
 
 
-#### Add a build parameters or env variable for each artifact you want to deploy. 
+#### - Add a build parameters or env variable for each artifact you want to deploy. 
 Here's an example using build parameters
 
 ![image](https://raw.githubusercontent.com/wiki/zhelyan/jenkins-chef-artifact-release/media/job_artifacts_cfg.png)
